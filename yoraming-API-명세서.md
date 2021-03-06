@@ -17,7 +17,10 @@ request
 
 response
 
-
+    {
+        "language_id": 7,
+        "success": true
+    }
 
 
 ## CERTIFICATE
