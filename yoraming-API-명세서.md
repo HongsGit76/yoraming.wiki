@@ -1,7 +1,9 @@
 # 스펙
 
 <details markdown="1">
-<summary>## CAREER</summary>
+## CAREER
+<summary>접기</summary>
+
 * 스펙 추가
 
     <span style="color:red">POST</span> spec/career
@@ -75,7 +77,9 @@
 </details>
 
 <details markdown="1">
-<summary>## CERTIFICATE</summary>
+## CERTIFICATE
+<summary>접기</summary>
+
 * 스펙 추가
 
     <span style="color:red">POST</span> spec/certificate
@@ -144,7 +148,9 @@
 </details>
 
 <details markdown="1">
-<summary>## LANGUAGE</summary>
+## LANGUAGE
+<summary>접기</summary>
+
 * 스펙 추가
 
     <span style="color:red">POST</span> spec/language
@@ -213,7 +219,9 @@
 </details>
 
 <details markdown="1">
-<summary>## ETC</summary>
+## ETC
+<summary>접기</summary>
+
 * 스펙 추가
 
     <span style="color:red">POST</span> spec/etc
