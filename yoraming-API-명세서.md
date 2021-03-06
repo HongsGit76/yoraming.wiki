@@ -1,7 +1,7 @@
 # 스펙
 
-## CAREER
-    
+<details markdown="1">
+<summary>## CAREER</summary>
 * 스펙 추가
 
     <span style="color:red">POST</span> spec/career
@@ -72,9 +72,10 @@
 
     { success: true }
 
+</details>
 
-## CERTIFICATE
-
+<details markdown="1">
+<summary>## CERTIFICATE</summary>
 * 스펙 추가
 
     <span style="color:red">POST</span> spec/certificate
@@ -140,9 +141,10 @@
 
     { success: true }
 
+</details>
 
-## LANGUAGE
-
+<details markdown="1">
+<summary>## LANGUAGE</summary>
 * 스펙 추가
 
     <span style="color:red">POST</span> spec/language
@@ -208,9 +210,10 @@
 
     { success: true }
 
+</details>
 
-## ETC
-
+<details markdown="1">
+<summary>## ETC</summary>
 * 스펙 추가
 
     <span style="color:red">POST</span> spec/etc
@@ -275,3 +278,6 @@
 **response**
 
     { success: true }
+
+
+</details>
