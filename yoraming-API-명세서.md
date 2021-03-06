@@ -41,6 +41,7 @@
     user_id  // ex) test@ajou.ac.kr
 
 **response**
+
     [
         {
             "career_id": 1,
@@ -115,6 +116,7 @@
     user_id  // ex) test@ajou.ac.kr
 
 **response**
+
     [
         {
             "certificate_id": 1,
@@ -141,4 +143,135 @@
 
 ## LANGUAGE
 
+* 스펙 추가
+
+    <span style="color:red">POST</span> spec/language
+
+**request**
+
+    {
+        "user_id": "test@ajou.ac.kr",
+        "language_name": "TOEIC",
+        "language_grade": "320",
+        "language_date" : "2023-03-01"
+    }
+
+**response**
+
+    {
+        "language_id": 1,
+        "success": true
+    }
+
+* 스펙 수정
+
+    <span style="color:red">PUT</span> spec/language
+
+**request**
+
+    not yet
+
+**response**
+
+    not yet
+
+* 스펙 보기
+
+    <span style="color:red">GET</span> spec/language
+
+**parameters**
+
+    user_id  // ex) test@ajou.ac.kr
+
+**response**
+
+    [
+        {
+            "language_id": 1,
+            "user_id": "test@ajou.ac.kr",
+            "language_name": "TOEIC",
+            "language_grade": "320",
+            "language_date" : "2023-03-01"
+        },
+    ]
+
+* 스펙 삭제
+
+    <span style="color:red">DELETE</span> spec/language
+
+**parameters**
+
+    user_id  // ex) test@ajou.ac.kr
+    language_id  // ex) 3
+
+**response**
+
+    { success: true }
+
+
 ## ETC
+
+* 스펙 추가
+
+    <span style="color:red">POST</span> spec/etc
+
+**request**
+
+    {
+        "user_id": "test@ajou.ac.kr",
+        "etc_title": "골드승급전",
+        "etc_content": "골드 승급",
+        "etc_date" : "2023-03-01"
+    }
+
+**response**
+
+    {
+        "etc_id": 1,
+        "success": true
+    }
+
+* 스펙 수정
+
+    <span style="color:red">PUT</span> spec/etc
+
+**request**
+
+    not yet
+
+**response**
+
+    not yet
+
+* 스펙 보기
+
+    <span style="color:red">GET</span> spec/etc
+
+**parameters**
+
+    user_id  // ex) test@ajou.ac.kr
+
+**response**
+
+    [
+        {
+            "etc_id": 1,
+            "user_id": "test@ajou.ac.kr",
+            "etc_title": "골드승급전",
+            "etc_content": "골드 승급",
+            "etc_date" : "2023-03-01"
+        },
+    ]
+
+* 스펙 삭제
+
+    <span style="color:red">DELETE</span> spec/etc
+
+**parameters**
+
+    user_id  // ex) test@ajou.ac.kr
+    etc_id  // ex) 3
+
+**response**
+
+    { success: true }
