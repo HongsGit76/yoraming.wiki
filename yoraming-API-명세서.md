@@ -7,7 +7,7 @@
 
 * 스펙 추가
 
-    <span style="color:red">POST</span> spec/career
+    <span style="color:blue">POST</span> spec/career
 
 **request**
 
