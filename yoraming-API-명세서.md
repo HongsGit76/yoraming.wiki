@@ -1,7 +1,8 @@
 # 스펙
 
-<details markdown="1">
 ## CAREER
+
+<details markdown="1">
 <summary>접기</summary>
 
 * 스펙 추가
@@ -76,8 +77,9 @@
 
 </details>
 
-<details markdown="1">
 ## CERTIFICATE
+
+<details markdown="1">
 <summary>접기</summary>
 
 * 스펙 추가
@@ -147,8 +149,9 @@
 
 </details>
 
-<details markdown="1">
 ## LANGUAGE
+
+<details markdown="1">
 <summary>접기</summary>
 
 * 스펙 추가
@@ -218,8 +221,9 @@
 
 </details>
 
-<details markdown="1">
 ## ETC
+
+<details markdown="1">
 <summary>접기</summary>
 
 * 스펙 추가
