@@ -33,9 +33,21 @@
 
 **request**
 
-    아직
+    {
+        "language_id": 1,
+        "user_id": "test@ajou.ac.kr",
+        "language_grade": "씐나는 알바경험(수정2)",
+        "language_date": "2021-03-01 ~ 2023-03-01",
+        "language_name": "야호야호"
+    }
 
 **response**
+
+    {
+    "language_id": 1,
+    "success": true
+    }
+
 
 * 스펙 보기
 
